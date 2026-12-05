@@ -24,3 +24,8 @@ Thumbs.db
 
 # Logs
 *.log
+# Notas locales de trabajo
+MISSION_CONTEXT.md
+PROJECT_RULES.md
+PROJECT_STATUS.md
+frontend_history_code_snapshot.md
